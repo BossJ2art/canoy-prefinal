@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">My UI</string>
+    <string name="name">rigiejosh</string>
+    <string name="wallet">Wallet</string>
+    <string name="savings">Savings</string>
+    <string name="credit">Credit</string>
+    <string name="cards">Cards</string>
+    <string name="loans">Loans</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="back_income_desc">Back Icon</string>
+    <string name="search_icon_desc">Search Icon</string>
+    <string name="cash_in">Cash In</string>
+    <string name="send">Send</string>
+
+
+
+
+</resources>

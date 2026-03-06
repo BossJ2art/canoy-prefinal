@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="main_bg">#FFFFFFFF</color>
+    <color name="Porcelain">#F7F9F7</color>
+    <color name="Frozen_water">#DBF9F0</color>
+    <color name="Celadon">#B3DEC1</color>
+    <color name="Midnight_viole">#210124</color>
+
+</resources>
